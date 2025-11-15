@@ -1,0 +1,11 @@
+name: ServerCommand
+version: 1.0.0
+main: live.ready4death.ServerCommandPlugin
+api-version: 1.21
+author: VitaminAddicted
+description: A plugin that adds server commands.
+
+commands:
+  info:
+    description: Displays server information.
+    usage: /info
