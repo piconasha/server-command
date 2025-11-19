@@ -42,7 +42,7 @@ public class ServerCommandPlugin extends JavaPlugin {
                 this.getLogger().info("Command " + annotation.name() + " is registered!");
             }
         } catch (Exception e) {
-            this.getLogger().severe("Failed to load command configuration!");
+            this.getLogger().severe("Failed to load command configuration: " + e.getLocalizedMessage());
             this.onDisable();
         }
     }

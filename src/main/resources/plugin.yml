@@ -9,3 +9,6 @@ commands:
   info:
     description: Displays server information.
     usage: /info
+  speed-up:
+    description: Add a SPEED effect to character.
+    usage: /speed-up <speedLv>
